@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ResumeAnalyzer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body>
+    <header>
+        <div class="logo">ResumeAnalyzer</div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#contact">Contact</a>
+            <button class="login-btn" id="openLogin">Login</button>
+            <button class="login-btn" id="logoutBtn" style="display:none;">Logout</button>
+        </nav>
+    </header>
+
+    <span id="welcomeMessage">
+        <span class="banner-icon"></span>
+        <span class="banner-text"></span>
+    </span>
+
+<section class="hero">
+    <h1>Transform Your Resume with AI</h1>
+    <p>Get automated feedback, ATS compatibility checks, and improve your chances of getting hired.</p>
+
+    <div id="upload-container" style="display:none;">
+        <div class="upload-area">
+            <label for="resume-upload" class="cta-btn">
+                <input type="file" id="resume-upload" accept=".pdf,.doc,.docx" style="display:none;">
+                <span id="upload-label">Analyze Your Resume</span>
+            </label>
+        </div>
+        <p id="file-name" class="file-status"></p>
+    </div>
+
+    <button class="cta-btn" id="analyze-unauth-btn">Analyze Your Resume</button>
+</section>
+
+<section id="job-details-section" class="details-section" style="display:none;">
+    <h2>2. Analyze & Review</h2>
+    <p class="subtitle-text">Review your resume preview and enter the job description for the AI analysis.</p>
+
+    <div class="analysis-grid">
+        <div class="resume-preview-panel">
+            <h3>Resume Preview</h3>
+            <iframe id="resume-iframe" src="" frameborder="0" width="100%" height="600px"></iframe>
+        </div>
+
+        <div class="job-details-panel">
+            <h3>Job Details</h3>
+            <form id="application-form">
+                <input type="hidden" id="uploaded-file-id" name="resume_file_id" value="">
+                
+                <div class="form-group">
+                    <label for="desired_role">Desired Job Role</label>
+                    <input type="text" id="desired_role" name="desired_role" required placeholder="e.g., Senior Frontend Developer">
+                </div>
+
+                <div class="form-group">
+                    <label for="company_name">Target Company</label>
+                    <input type="text" id="company_name" name="company_name" required placeholder="e.g., Tesla, Google, Local Startup X">
+                </div>
+
+                <div class="form-group">
+                    <label for="job_description_text">Paste Full Job Description (Required for Matching)</label>
+                    <textarea id="job_description_text" name="job_description_text" required
+                              placeholder="Copy and paste the entire job description text here..."></textarea>
+                </div>
+
+                <button type="submit" class="cta-btn analysis-btn">Check ATS Score</button>
+                <p id="analysis-message" class="file-status"></p>
+            </form>
+        </div>
+    </div>
+</section>
+<section id="features" class="features">
+        <h2>Powerful Features</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3> Automated Scoring</h3>
+                <p>Instantly evaluate your resume’s strengths and weaknesses with AI-driven insights.</p>
+            </div>
+            <div class="feature-card">
+                <h3> ATS Check</h3>
+                <p>Ensure your resume passes applicant tracking systems for better visibility.</p>
+            </div>
+            <div class="feature-card">
+                <h3> Personalized Feedback</h3>
+                <p>Receive actionable suggestions tailored to your career goals & industry.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 class="title">Welcome Back !!</h2>
+            <p class="subtitle">Login or create an account to continue</p>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <div class="btn-group">
+                <button id="loginBtn" class="btn-primary">Login</button>
+                <button id="signupBtn" class="btn-secondary">Sign Up</button>
+            </div>
+            <p id="message" class="msg"></p>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <p>© 2025 ResumeAnalyzer. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>

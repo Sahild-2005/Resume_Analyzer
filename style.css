@@ -1,0 +1,471 @@
+/* Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(to bottom right, #f9fafc, #eef2f9);
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background: rgba(0, 74, 173, 0.95);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.6rem;
+    letter-spacing: -0.5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background: #ffb100;
+    transition: width 0.3s;
+}
+nav a:hover::after {
+    width: 100%;
+}
+.login-btn {
+    background: white;
+    color: #004aad;
+    border: none;
+    padding: 0.6rem 1.3rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.login-btn:hover {
+    background: #ffb100;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(255,177,0,0.5);
+}
+
+/* Hero Section */
+.hero {
+    flex: 1;
+    background: linear-gradient(120deg, #004aad, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 7rem 2rem;
+    border-bottom-left-radius: 80px;
+    border-bottom-right-radius: 80px;
+}
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.hero p {
+    font-size: 1.25rem;
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.9;
+}
+.cta-btn {
+    background: #ffb100;
+    border: none;
+    padding: 1rem 3rem;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #004aad;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 177, 0, 0.5);
+    transition: all 0.3s ease;
+    display: inline-block; /* Ensure this is a block element for sizing */
+}
+.cta-btn:hover {
+    background: #e6a600;
+    transform: translateY(-3px);
+}
+
+/* File Upload Styles */
+.upload-area {
+    margin-top: 2.5rem;
+}
+.file-status {
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: white; 
+}
+
+/* ========================================================= */
+/* NEW STYLES FOR JOB DETAILS FORM (STEP 2) */
+/* ========================================================= */
+.details-section {
+    padding: 3rem 2rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 3rem auto 5rem auto; /* Center it and add space at the bottom */
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.details-section h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #004aad;
+}
+
+.subtitle-text {
+    font-size: 1.1rem;
+    color: #64748b;
+    margin-bottom: 2rem;
+}
+
+.details-section .form-group {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.details-section label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1e293b;
+}
+
+.details-section input[type="text"], 
+.details-section textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.details-section input[type="text"]:focus, 
+.details-section textarea:focus {
+    border-color: #004aad;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 74, 173, 0.2);
+}
+
+.details-section textarea {
+    min-height: 250px;
+    resize: vertical;
+}
+
+.analysis-btn {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+/* Style for the analysis message below the new form */
+#analysis-message {
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #475569; 
+}
+/* ========================================================= */
+/* END NEW STYLES */
+/* ========================================================= */
+
+/* Features */
+.features {
+    padding: 5rem 2rem;
+    text-align: center;
+}
+.features h2 {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+.features-grid {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.feature-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    width: 300px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+.feature-card h3 {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    color: #004aad;
+}
+.feature-card p {
+    color: #475569;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 1.2rem 0;
+    margin-top: auto;
+    font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .features h2 { font-size: 1.8rem; }
+    .feature-card { width: 100%; max-width: 350px; }
+    nav { gap: 1rem; }
+}
+
+/* Modal Background */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Card */
+.modal-content {
+    background: white;
+    padding: 2rem;
+    width: 350px;
+    border-radius: 16px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { transform: translateY(-10px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Close Button */
+.close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #888;
+}
+.close:hover { color: #333; }
+
+/* Titles */
+.modal-content .title {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #004aad;
+}
+.modal-content .subtitle {
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    color: #64748b;
+}
+
+/* Inputs */
+.modal-content input {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 0.6rem 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 0.95rem;
+}
+.modal-content input:focus {
+    outline: none;
+    border-color: #004aad;
+    box-shadow: 0 0 6px rgba(0,74,173,0.3);
+}
+
+/* Buttons */
+.btn-group {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+.btn-primary, .btn-secondary {
+    flex: 1;
+    padding: 0.7rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-primary {
+    background: #004aad;
+    color: white;
+}
+.btn-primary:hover {
+    background: #003080;
+}
+.btn-secondary {
+    background: #ffb100;
+    color: #fff;
+}
+.btn-secondary:hover {
+    background: #e6a600;
+}
+
+/* Message */
+.msg {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #004aad;
+}
+/* Golden-Yellow Welcome Banner */
+#welcomeMessage {
+    display: none; /* Hide by default */
+}
+.welcome-banner {
+    padding: 1.8rem 2.5rem;
+    margin-top: 2rem;
+
+    /* Box Styling */
+    background: #fff8e1; /* Very light yellow background */
+    border: 2px solid #ffb100; /* Solid golden-yellow border */
+    border-radius: 16px;
+    box-shadow: 0 0 15px rgba(255, 177, 0, 0.4), 0 12px 24px rgba(0, 0, 0, 0.1); 
+    text-align: center;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    
+    /* Initial state for animation */
+    transform: translateY(-40px);
+    opacity: 0;
+    animation: slideInFade 0.8s forwards cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.welcome-banner .banner-icon {
+    font-size: 2.2rem;
+    margin-right: 1.2rem;
+    line-height: 1;
+    display: inline-block;
+    color: #ffb100; 
+    
+    /* Subtle Animation */
+    animation: bounceAndFade 1.2s forwards 0.2s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+.welcome-banner .banner-text {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #333; 
+    display: inline-block;
+    
+    /* Subtle Animation */
+    transform: translateY(10px);
+    opacity: 0;
+    animation: slideUpFade 0.8s forwards 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Animations */
+@keyframes slideInFade {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUpFade {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes bounceAndFade {
+    0% { transform: scale(0.5); opacity: 0; }
+    60% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(1); }
+}
+
+/* --- NEW STYLES FOR RESUME PREVIEW GRID --- */
+
+.analysis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 30px;
+    text-align: left;
+    margin-top: 2rem;
+}
+
+.resume-preview-panel, .job-details-panel {
+    padding: 15px;
+    border: 1px solid #e0e7ff;
+    border-radius: 8px;
+    background-color: #f7f9fc;
+}
+
+.resume-preview-panel h3, .job-details-panel h3 {
+    margin-bottom: 15px;
+    color: #004aad;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+#resume-iframe {
+    /* Styles for the PDF viewer */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Make it responsive for smaller screens */
+@media (max-width: 900px) {
+    .analysis-grid {
+        grid-template-columns: 1fr; /* Stacks the columns vertically */
+    }
+}
