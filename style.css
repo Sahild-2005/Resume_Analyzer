@@ -469,3 +469,32 @@ footer {
         grid-template-columns: 1fr; /* Stacks the columns vertically */
     }
 }
+
+/* ---------- Welcome Banner ---------- */
+#welcomeMessage {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    margin: 20px auto;
+    padding: 12px 24px;
+    max-width: fit-content;
+
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 999px;
+
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+}
+
+#welcomeMessage .banner-icon {
+    font-size: 18px;
+}
+
+#welcomeMessage .banner-text {
+    font-family: 'Inter', sans-serif;
+}
